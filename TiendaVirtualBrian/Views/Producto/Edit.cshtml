@@ -1,0 +1,13 @@
+﻿@model Producto
+
+<h2>Editar Producto</h2>
+
+<form method="post">
+    <input type="hidden" asp-for="Id" />
+
+    Nombre: <input asp-for="Nombre" /><br />
+    Precio: <input asp-for="Precio" /><br />
+    Stock: <input asp-for="Stock" /><br />
+
+    <button type="submit">Actualizar</button>
+</form>

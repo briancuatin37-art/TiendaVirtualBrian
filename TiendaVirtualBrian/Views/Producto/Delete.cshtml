@@ -1,0 +1,9 @@
+﻿@model Producto
+
+<h2>Eliminar Producto</h2>
+
+<p>¿Seguro que deseas eliminar @Model.Nombre?</p>
+
+<form method="post" action="/Producto/DeleteConfirmed/@Model.Id">
+    <button type="submit">Eliminar</button>
+</form>
